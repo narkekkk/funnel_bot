@@ -1,0 +1,28 @@
+global_settings:
+  gemini_api_key: your_gemini_api_key_here
+  slack_webhook_url: your_slack_webhook_url_here
+  max_concurrent_sites: 3
+  retry_attempts: 3
+  retry_delay_seconds: 5
+  results_retention_days: 30
+  screenshot_quality: 90
+  browser_headless: true
+websites:
+- name: Example Quiz Site
+  url: https://example-quiz.com
+  folder_name: example-quiz
+  check_frequency: daily
+  login_required: false
+  instructions: This is a quiz site. Fill out any forms you see and submit them.
+  max_interactions: 10
+  timeout_seconds: 30
+- name: PDF Converter
+  url: https://example-pdf-converter.com
+  folder_name: pdf-converter
+  check_frequency: daily
+  login_required: true
+  username: your_username
+  password: your_password
+  instructions: Upload a test file and convert it to PDF.
+  max_interactions: 5
+  timeout_seconds: 60

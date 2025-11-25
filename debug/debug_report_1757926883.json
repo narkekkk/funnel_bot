@@ -1,0 +1,229 @@
+{
+  "timestamp": 1757926883,
+  "dom_snapshot": {
+    "success": true,
+    "yaml_content": "- generic [active] [ref=e1]:\n  - generic [ref=e401]:\n    - banner [ref=e402]:\n      - generic [ref=e403]:\n        - button \"Back\" [ref=e404] [cursor=pointer]:\n          - img [ref=e405]\n          - generic [ref=e407]: Back\n        - link \"JobHire.AI logo\" [ref=e408] [cursor=pointer]:\n          - /url: /\n          - img \"JobHire.AI logo\" [ref=e409]\n    - main [ref=e417]:\n      - generic [ref=e418]:\n        - img \"Impressive! image\" [ref=e420]\n        - heading \"Impressive!\" [level=1] [ref=e421]\n        - paragraph [ref=e423]: Your experience makes you stand out! Employers will be eager to see what you bring to the table!\n      - button \"Continue\" [ref=e425] [cursor=pointer]:\n        - generic [ref=e426]: Continue\n        - img [ref=e427]\n  - alert [ref=e97]",
+    "total_elements": 18,
+    "interactive_elements": [
+      {
+        "ref": "e404",
+        "role": "button",
+        "name": "Back",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "Back button",
+        "children_count": 2,
+        "path": [
+          "generic",
+          "generic",
+          "banner",
+          "generic"
+        ],
+        "is_in_banner": true
+      },
+      {
+        "ref": "e408",
+        "role": "link",
+        "name": "JobHire.AI logo",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "JobHire.AI logo link",
+        "children_count": 1,
+        "path": [
+          "generic",
+          "generic",
+          "banner",
+          "generic"
+        ],
+        "is_in_banner": true
+      },
+      {
+        "ref": "e425",
+        "role": "button",
+        "name": "Continue",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "Continue button",
+        "children_count": 2,
+        "path": [
+          "generic",
+          "generic",
+          "main"
+        ],
+        "is_in_banner": false
+      }
+    ],
+    "root_elements": [
+      {
+        "ref": "e1",
+        "role": "generic",
+        "name": null,
+        "level": null,
+        "cursor": null,
+        "url": null,
+        "interactive": false,
+        "description": "Generic element e1",
+        "children_count": 2,
+        "path": [],
+        "is_in_banner": false
+      }
+    ],
+    "page_info": {
+      "url": "https://jobhire.ai/job-matcher/11",
+      "title": "Start Your Job Search Today with the JobHire.AI Quiz"
+    },
+    "visual_analysis_summary": {
+      "has_screenshot": true,
+      "continue_buttons_analyzed": 0,
+      "visually_selected_elements": 0,
+      "visual_changes_detected": 0
+    }
+  },
+  "recent_actions": [
+    {
+      "timestamp": 1757926768.846421,
+      "state": "SELECTING",
+      "page_analysis": {
+        "interactive_elements_count": 4,
+        "page_url": "https://jobhire.ai/job-matcher/7",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "text_input",
+          "total_answer_choices": 1,
+          "unselected_choices": 0,
+          "selections_made": 2,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": true,
+          "needs_more_selections": false,
+          "min_selections_needed": 2
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757926793.724724,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 10,
+        "page_url": "https://jobhire.ai/job-matcher/8",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "multi_select",
+          "total_answer_choices": 7,
+          "unselected_choices": 7,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757926817.22274,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 10,
+        "page_url": "https://jobhire.ai/job-matcher/9",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 8,
+          "unselected_choices": 8,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757926841.456022,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 4,
+        "page_url": "https://jobhire.ai/job-matcher/10",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 1,
+          "unselected_choices": 1,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757926875.184266,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 3,
+        "page_url": "https://jobhire.ai/job-matcher/11",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 0,
+          "unselected_choices": 0,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    }
+  ],
+  "element_states": [
+    {
+      "ref": "e404",
+      "description": "Back button",
+      "role": "button",
+      "is_disabled": false,
+      "is_in_banner": true
+    },
+    {
+      "ref": "e408",
+      "description": "JobHire.AI logo link",
+      "role": "link",
+      "is_disabled": false,
+      "is_in_banner": true
+    },
+    {
+      "ref": "e425",
+      "description": "Continue button",
+      "role": "button",
+      "is_disabled": false,
+      "is_in_banner": false
+    }
+  ],
+  "screenshot_path": "debug/stuck_state_1757926883.png"
+}

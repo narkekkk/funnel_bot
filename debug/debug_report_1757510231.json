@@ -1,0 +1,180 @@
+{
+  "timestamp": 1757510231,
+  "dom_snapshot": {
+    "success": true,
+    "yaml_content": "- generic [active] [ref=e2]:\n  - alert [ref=e1]\n  - main [ref=e3]:\n    - generic [ref=e842]:\n      - generic [ref=e843]:\n        - generic [ref=e844]:\n          - text: Matching you with\n          - text: remote jobs\n          - text: based on\n          - text: your profile\n        - generic [ref=e846]:\n          - generic [ref=e851]:\n            - generic [ref=e852]: 100%\n            - img [ref=e853]\n          - generic [ref=e855]:\n            - generic [ref=e856]:\n              - img [ref=e918]\n              - generic [ref=e861]: Categories & Salary\n            - generic [ref=e862]:\n              - img [ref=e921]\n              - generic [ref=e868]: Experience\n            - generic [ref=e869]:\n              - img [ref=e927]\n              - generic [ref=e875]: Availability\n            - generic [ref=e876]:\n              - img [ref=e930]\n              - generic [ref=e882]: Location\n            - generic [ref=e883]:\n              - img [ref=e933]\n              - generic [ref=e889]: Preferences\n          - generic [ref=e891]:\n            - generic [ref=e892]:\n              - img \"user\" [ref=e893]\n              - generic [ref=e894]:\n                - img [ref=e895]\n                - img [ref=e899]\n                - img [ref=e903]\n                - img [ref=e907]\n                - img [ref=e911]\n            - generic [ref=e915]:\n              - generic [ref=e916]: Rafael Cintron wrote a review for RemoteJobsFinder\n              - generic [ref=e917]: \u201cI love how RemoteJobsFinder simplifies the job search process! The AI recommendations are incredibly accurate, and I found a remote HR role online that\u2019s perfect to me. The platform is easy to use, and the support team is very responsive.\u201d\n      - generic [ref=e939]:\n        - generic [ref=e940]: Success!\n        - generic [ref=e941]:\n          - generic [ref=e942]: We found\n          - generic [ref=e943]: 560 remote jobs\n          - generic [ref=e944]: that match your profile!\n        - img [ref=e946]\n        - button \"Continue\" [ref=e982] [cursor=pointer]",
+    "total_elements": 46,
+    "interactive_elements": [
+      {
+        "ref": "e982",
+        "role": "button",
+        "name": "Continue",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "Continue button",
+        "children_count": 0,
+        "path": [
+          "generic",
+          "main",
+          "generic",
+          "generic"
+        ],
+        "is_in_banner": false
+      }
+    ],
+    "root_elements": [
+      {
+        "ref": "e2",
+        "role": "generic",
+        "name": null,
+        "level": null,
+        "cursor": null,
+        "url": null,
+        "interactive": false,
+        "description": "Generic element e2",
+        "children_count": 2,
+        "path": [],
+        "is_in_banner": false
+      }
+    ],
+    "page_info": {
+      "url": "https://remotejobsfinder.co/en/onboarding/41/quiz/loader/fast",
+      "title": "RemoteJobsFinder"
+    },
+    "visual_analysis_summary": {
+      "has_screenshot": true,
+      "continue_buttons_analyzed": 0,
+      "visually_selected_elements": 0,
+      "visual_changes_detected": 0
+    }
+  },
+  "recent_actions": [
+    {
+      "timestamp": 1757510000.28602,
+      "state": "TRANSITIONING",
+      "page_analysis": {
+        "interactive_elements_count": 4,
+        "page_url": "https://remotejobsfinder.co/en/onboarding/41/quiz",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 4,
+          "unselected_choices": 4,
+          "selections_made": 14,
+          "continue_buttons_available": 0,
+          "active_continue_buttons": 0,
+          "ready_for_continue": false,
+          "needs_more_selections": false,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757510057.858131,
+      "state": "TRANSITIONING",
+      "page_analysis": {
+        "interactive_elements_count": 3,
+        "page_url": "https://remotejobsfinder.co/en/onboarding/41/quiz",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 3,
+          "unselected_choices": 3,
+          "selections_made": 15,
+          "continue_buttons_available": 0,
+          "active_continue_buttons": 0,
+          "ready_for_continue": false,
+          "needs_more_selections": false,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757510099.489419,
+      "state": "TRANSITIONING",
+      "page_analysis": {
+        "interactive_elements_count": 4,
+        "page_url": "https://remotejobsfinder.co/en/onboarding/41/quiz",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 4,
+          "unselected_choices": 4,
+          "selections_made": 16,
+          "continue_buttons_available": 0,
+          "active_continue_buttons": 0,
+          "ready_for_continue": false,
+          "needs_more_selections": false,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757510155.496926,
+      "state": "TRANSITIONING",
+      "page_analysis": {
+        "interactive_elements_count": 4,
+        "page_url": "https://remotejobsfinder.co/en/onboarding/41/quiz",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 4,
+          "unselected_choices": 4,
+          "selections_made": 17,
+          "continue_buttons_available": 0,
+          "active_continue_buttons": 0,
+          "ready_for_continue": false,
+          "needs_more_selections": false,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757510201.755667,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 1,
+        "page_url": "https://remotejobsfinder.co/en/onboarding/41/quiz/loader/fast",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 0,
+          "unselected_choices": 0,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    }
+  ],
+  "element_states": [
+    {
+      "ref": "e982",
+      "description": "Continue button",
+      "role": "button",
+      "is_disabled": false,
+      "is_in_banner": false
+    }
+  ],
+  "screenshot_path": "debug/stuck_state_1757510231.png"
+}

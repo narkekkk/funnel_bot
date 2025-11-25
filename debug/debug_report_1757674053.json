@@ -1,0 +1,203 @@
+{
+  "timestamp": 1757674053,
+  "dom_snapshot": {
+    "success": true,
+    "yaml_content": "- generic [active] [ref=e1]:\n  - generic [ref=e1136]:\n    - banner [ref=e1137]:\n      - link \"JobHire.AI logo\" [ref=e1138] [cursor=pointer]:\n        - /url: /\n        - img \"JobHire.AI logo\" [ref=e1139]\n    - main [ref=e1140]:\n      - generic [ref=e1141]:\n        - img \"confetti\" [ref=e1143]\n        - heading \"Stay Ahead with AI in Your Job Search\" [level=1] [ref=e1144]\n        - paragraph [ref=e1146]:\n          - text: Over 35,000 people have found jobs thanks to our service. We combine cutting-edge technology with a personal touch to help you succeed.\n          - strong [ref=e1147]: And it's working!\n        - img \"Before Endless networking with no results Overwhelming job boards Manual applications After Smart, automated applications Land interviews faster\" [ref=e1148]\n        - generic [ref=e1149]:\n          - generic [ref=e1150]: \"In the past 24 hours:\"\n          - generic [ref=e1151]:\n            - generic [ref=e1152]:\n              - generic [ref=e1153]: 475 people received interview invitations\n              - generic [ref=e1154]:\n                - generic [ref=e1155]:\n                  - generic [ref=e1156]: brian***@gmail.com\n                  - generic [ref=e1157]: gloria***@yahoo.com\n                  - generic [ref=e1158]: tree***@gmail.com\n                - generic [ref=e1159]:\n                  - generic [ref=e1160]: risew***@gmail.com\n                  - generic [ref=e1161]: nglabs***@gmail.com\n                  - generic [ref=e1162]: story***@gmail.com\n            - generic [ref=e1163]:\n              - generic [ref=e1164]: 177 people found jobs\n              - generic [ref=e1165]:\n                - generic [ref=e1166]:\n                  - generic [ref=e1167]: stan***@gmail.com\n                  - generic [ref=e1168]: alicen***@gmail.com\n                  - generic [ref=e1169]: beer***@gmail.com\n                - generic [ref=e1170]:\n                  - generic [ref=e1171]: tsv***@outlook.com\n                  - generic [ref=e1172]: lover***@gmail.com\n                  - generic [ref=e1173]: riga6***@gmail.com\n      - button \"Continue\" [ref=e1175] [cursor=pointer]:\n        - generic [ref=e1176]: Continue\n        - img [ref=e1177]\n  - alert [ref=e97]: Explore JobHire.AI Plans \u2013 Unlock Tailored Job Search Solutions",
+    "total_elements": 41,
+    "interactive_elements": [
+      {
+        "ref": "e1138",
+        "role": "link",
+        "name": "JobHire.AI logo",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "JobHire.AI logo link",
+        "children_count": 1,
+        "path": [
+          "generic",
+          "generic",
+          "banner"
+        ],
+        "is_in_banner": true
+      },
+      {
+        "ref": "e1175",
+        "role": "button",
+        "name": "Continue",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "Continue button",
+        "children_count": 2,
+        "path": [
+          "generic",
+          "generic",
+          "main"
+        ],
+        "is_in_banner": false
+      }
+    ],
+    "root_elements": [
+      {
+        "ref": "e1",
+        "role": "generic",
+        "name": null,
+        "level": null,
+        "cursor": null,
+        "url": null,
+        "interactive": false,
+        "description": "Generic element e1",
+        "children_count": 2,
+        "path": [],
+        "is_in_banner": false
+      }
+    ],
+    "page_info": {
+      "url": "https://jobhire.ai/job-matcher/plans/introduction",
+      "title": "Explore JobHire.AI Plans \u2013 Unlock Tailored Job Search Solutions"
+    },
+    "visual_analysis_summary": {
+      "has_screenshot": true,
+      "continue_buttons_analyzed": 0,
+      "visually_selected_elements": 0,
+      "visual_changes_detected": 0
+    }
+  },
+  "recent_actions": [
+    {
+      "timestamp": 1757673680.739187,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 5,
+        "page_url": "https://jobhire.ai/job-matcher/28",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "text_input",
+          "total_answer_choices": 2,
+          "unselected_choices": 2,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 2
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757673748.352664,
+      "state": "SELECTING",
+      "page_analysis": {
+        "interactive_elements_count": 5,
+        "page_url": "https://jobhire.ai/job-matcher/28",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "text_input",
+          "total_answer_choices": 2,
+          "unselected_choices": 1,
+          "selections_made": 1,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 2
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757673863.144691,
+      "state": "SELECTING",
+      "page_analysis": {
+        "interactive_elements_count": 5,
+        "page_url": "https://jobhire.ai/job-matcher/28",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "text_input",
+          "total_answer_choices": 2,
+          "unselected_choices": 1,
+          "selections_made": 1,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 2
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757673943.2437818,
+      "state": "SELECTING",
+      "page_analysis": {
+        "interactive_elements_count": 5,
+        "page_url": "https://jobhire.ai/job-matcher/28",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "text_input",
+          "total_answer_choices": 2,
+          "unselected_choices": 1,
+          "selections_made": 1,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 2
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757674024.21739,
+      "state": "SELECTING",
+      "page_analysis": {
+        "interactive_elements_count": 2,
+        "page_url": "https://jobhire.ai/job-matcher/plans/introduction",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 0,
+          "unselected_choices": 0,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    }
+  ],
+  "element_states": [
+    {
+      "ref": "e1138",
+      "description": "JobHire.AI logo link",
+      "role": "link",
+      "is_disabled": false,
+      "is_in_banner": true
+    },
+    {
+      "ref": "e1175",
+      "description": "Continue button",
+      "role": "button",
+      "is_disabled": false,
+      "is_in_banner": false
+    }
+  ],
+  "screenshot_path": "debug/stuck_state_1757674053.png"
+}

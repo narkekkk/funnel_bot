@@ -1,0 +1,203 @@
+{
+  "timestamp": 1757887938,
+  "dom_snapshot": {
+    "success": true,
+    "yaml_content": "- generic [ref=e2]:\n  - region \"Notifications (F8)\":\n    - list\n  - generic [ref=e219]:\n    - banner [ref=e220]:\n      - link \"ApplyMe\" [ref=e222] [cursor=pointer]:\n        - /url: https://applyme.co\n    - main [ref=e225]:\n      - img \"Two people shaking hands - illustration of trust and partnership\" [ref=e226]\n      - heading \"Your trust means a lot to us.\" [level=1] [ref=e227]\n      - paragraph [ref=e228]:\n        - text: Including this information may help you match with\n        - strong [ref=e229]: employers who value diversity and inclusivity\n        - text: .\n      - button \"Continue \u2192\" [ref=e230] [cursor=pointer]",
+    "total_elements": 10,
+    "interactive_elements": [
+      {
+        "ref": "e222",
+        "role": "link",
+        "name": "ApplyMe",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "ApplyMe link",
+        "children_count": 0,
+        "path": [
+          "generic",
+          "generic",
+          "banner"
+        ],
+        "is_in_banner": true
+      },
+      {
+        "ref": "e230",
+        "role": "button",
+        "name": "Continue \u2192",
+        "level": null,
+        "cursor": "pointer",
+        "url": null,
+        "interactive": true,
+        "description": "Continue \u2192 button",
+        "children_count": 0,
+        "path": [
+          "generic",
+          "generic",
+          "main"
+        ],
+        "is_in_banner": false
+      }
+    ],
+    "root_elements": [
+      {
+        "ref": "e2",
+        "role": "generic",
+        "name": null,
+        "level": null,
+        "cursor": null,
+        "url": null,
+        "interactive": false,
+        "description": "Generic element e2",
+        "children_count": 1,
+        "path": [],
+        "is_in_banner": false
+      }
+    ],
+    "page_info": {
+      "url": "https://quiz.applyme.co/step20?sessionId=b44c6e87-559b-4c2e-9ab9-387f98402d67",
+      "title": "Privacy Policy - Step 20 - ApplyMe"
+    },
+    "visual_analysis_summary": {
+      "has_screenshot": true,
+      "continue_buttons_analyzed": 0,
+      "visually_selected_elements": 0,
+      "visual_changes_detected": 0
+    }
+  },
+  "recent_actions": [
+    {
+      "timestamp": 1757887853.1706188,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 15,
+        "page_url": "https://quiz.applyme.co/step16?sessionId=b44c6e87-559b-4c2e-9ab9-387f98402d67",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 14,
+          "unselected_choices": 14,
+          "selections_made": 0,
+          "continue_buttons_available": 0,
+          "active_continue_buttons": 0,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757887869.6890721,
+      "state": "SELECTING",
+      "page_analysis": {
+        "interactive_elements_count": 16,
+        "page_url": "https://quiz.applyme.co/step16?sessionId=b44c6e87-559b-4c2e-9ab9-387f98402d67",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 14,
+          "unselected_choices": 13,
+          "selections_made": 1,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": true,
+          "needs_more_selections": false,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757887892.513227,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 5,
+        "page_url": "https://quiz.applyme.co/step18?sessionId=b44c6e87-559b-4c2e-9ab9-387f98402d67",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 4,
+          "unselected_choices": 4,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757887909.6065779,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 5,
+        "page_url": "https://quiz.applyme.co/step19?sessionId=b44c6e87-559b-4c2e-9ab9-387f98402d67",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 4,
+          "unselected_choices": 4,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    },
+    {
+      "timestamp": 1757887933.770357,
+      "state": "INITIAL",
+      "page_analysis": {
+        "interactive_elements_count": 2,
+        "page_url": "https://quiz.applyme.co/step20?sessionId=b44c6e87-559b-4c2e-9ab9-387f98402d67",
+        "has_continue_buttons": false
+      },
+      "decision": {
+        "quiz_analysis": {
+          "question_type": "single_select",
+          "total_answer_choices": 0,
+          "unselected_choices": 0,
+          "selections_made": 0,
+          "continue_buttons_available": 1,
+          "active_continue_buttons": 1,
+          "ready_for_continue": false,
+          "needs_more_selections": true,
+          "min_selections_needed": 1
+        }
+      },
+      "confidence": 0
+    }
+  ],
+  "element_states": [
+    {
+      "ref": "e222",
+      "description": "ApplyMe link",
+      "role": "link",
+      "is_disabled": false,
+      "is_in_banner": true
+    },
+    {
+      "ref": "e230",
+      "description": "Continue \u2192 button",
+      "role": "button",
+      "is_disabled": false,
+      "is_in_banner": false
+    }
+  ],
+  "screenshot_path": "debug/stuck_state_1757887938.png"
+}

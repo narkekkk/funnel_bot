@@ -1,0 +1,36 @@
+BROWSER SESSION ISOLATION ISSUE - FILES FOR EXTERNAL REVIEW
+
+Essential Files to Send:
+1. src/automation/browser.py - Core browser management with isolation attempts
+2. src/mcp/client.py - MCP client browser handling  
+3. config.yaml - Website configurations
+4. src/config/models.py - Configuration data models
+5. src/core/automation_engine.py - Base automation engine (focus on lines 48-140)
+6. src/core/mcp_automation_engine.py - MCP automation engine (focus on lines 22-200)
+7. results/2025-09-10_14-29-57_Remote_Jobs_Finder_Quiz/results/session.json - Example session
+8. Recent terminal output showing the issue
+
+PROBLEM DESCRIPTION:
+Browser sessions are not properly isolated between automation runs. When running the same quiz website multiple times, the website remembers the previous session state, preventing the quiz from starting fresh each time.
+
+EXPECTED: Each run should start with a completely clean browser session, as if visiting the website for the first time.
+
+CURRENT: Website remembers previous interactions, quiz progress, and possibly cookies/localStorage from previous runs.
+
+EVIDENCE: Multiple timestamped session directories show the system runs multiple times, but the website behavior suggests session persistence despite our isolation attempts.
+
+ISOLATION METHODS TRIED:
+- Temporary user data directories per session
+- Incognito mode browser arguments
+- Storage clearing via JavaScript (localStorage, sessionStorage, IndexedDB, cookies)
+- Multiple storage clearing attempts  
+- Browser context isolation
+- Extra HTTP headers for cache control
+
+The issue persists despite these measures, suggesting either:
+1. Our isolation approach has gaps
+2. The website uses persistent storage methods we haven't covered
+3. There's a timing issue with when storage is cleared
+4. Browser process persistence is causing the issue
+
+Please review and suggest improvements to achieve true session isolation.
